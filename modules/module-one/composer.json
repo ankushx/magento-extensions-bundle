@@ -1,0 +1,26 @@
+{
+    "name": "yourvendor/module-one",
+    "description": "Magento 2 Module One - Sample Extension One",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": [
+        "proprietary"
+    ],
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "YourVendor\\ModuleOne\\": ""
+        }
+    },
+    "require": {
+        "php": "~7.4.0|~8.1.0|~8.2.0|~8.3.0"
+    },
+    "authors": [
+        {
+            "name": "Your Name",
+            "email": "your.email@example.com"
+        }
+    ]
+}

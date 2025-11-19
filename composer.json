@@ -1,0 +1,40 @@
+{
+    "name": "yourvendor/magento-extensions-bundle",
+    "description": "Magento 2 Extensions Bundle - Includes Module One, Two, and Three",
+    "type": "metapackage",
+    "version": "1.0.0",
+    "license": [
+        "proprietary"
+    ],
+    "require": {
+        "yourvendor/module-one": "*",
+        "yourvendor/module-two": "*",
+        "yourvendor/module-three": "*"
+    },
+    "repositories": [
+        {
+            "type": "path",
+            "url": "modules/module-one"
+        },
+        {
+            "type": "path",
+            "url": "modules/module-two"
+        },
+        {
+            "type": "path",
+            "url": "modules/module-three"
+        }
+    ],
+    "authors": [
+        {
+            "name": "Your Name",
+            "email": "your.email@example.com",
+            "homepage": "https://yourwebsite.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "email": "support@example.com",
+        "issues": "https://github.com/ankushx/magento-extensions-bundle/issues"
+    }
+}
